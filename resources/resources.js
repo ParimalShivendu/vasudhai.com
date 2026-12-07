@@ -11,7 +11,7 @@ var GATE = {
   provider: 'google',
   // After FormSubmit's confirmation email you can swap the address for the random string it sends you.
   formsubmit: { to: 'founder@vasudhai.com' },
-  google: { action: 'https://docs.google.com/forms/d/e/1FAIpQLSeWmQhavtplBnqtMWc8uBpOCvh1e4hMBKLASeFHrAZMVCTL2w/formResponse', emailField: 'entry.792946141', resourceField: 'entry.1702513342' }, // https://docs.google.com/forms/d/e/<id>/formResponse, entry.123, entry.456
+  google: { action: 'https://docs.google.com/forms/d/e/1FAIpQLSe2KDBYxyzGSvmIx9nCUY-qUTu0WPw5E0wg2UB1E-vLpfhS7A/formResponse', emailField: 'entry.1190977024', resourceField: 'entry.1075354019' }, // https://docs.google.com/forms/d/e/<id>/formResponse, entry.123, entry.456
   formspree: { endpoint: '' }                                // https://formspree.io/f/<id>
 };
 
