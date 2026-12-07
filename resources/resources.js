@@ -109,7 +109,10 @@ function isWorkEmail(email) {
       back.classList.remove('open'); say('Thanks for signing up');
       if (pending) pending();
     }).catch(function () {
-      err.textContent = 'Something went wrong. Please try again.'; err.style.display = 'block';
+      // If the email service is down, don't block the visitor: let the download go ahead
+      // and ask again next time (we don't mark them as signed up).
+      back.classList.remove('open');
+      if (pending) pending();
     }).then(function () { go.disabled = false; go.textContent = 'Continue'; });
   });
 
