@@ -2,16 +2,16 @@
  *
  * SIGN-UP GATE: set GATE.provider to turn on "Sign up to download".
  *   ''           : gate off, downloads go straight through
- *   'formsubmit' : each sign-up is emailed to formsubmit.to (current setting)
- *   'google'     : emails land in a Google Form / Google Sheet
+ *   'formsubmit' : each sign-up is emailed to formsubmit.to
+ *   'google'     : sign-ups land in the "Vasudhai download sign-ups" Google Form / Sheet (current setting)
  *   'formspree' : emails land in a Formspree inbox
  * Fill in the matching settings below.
  */
 var GATE = {
-  provider: 'formsubmit',
+  provider: 'google',
   // After FormSubmit's confirmation email you can swap the address for the random string it sends you.
   formsubmit: { to: 'founder@vasudhai.com' },
-  google: { action: '', emailField: '', resourceField: '' }, // https://docs.google.com/forms/d/e/<id>/formResponse, entry.123, entry.456
+  google: { action: 'https://docs.google.com/forms/d/e/1FAIpQLSeWmQhavtplBnqtMWc8uBpOCvh1e4hMBKLASeFHrAZMVCTL2w/formResponse', emailField: 'entry.792946141', resourceField: 'entry.1702513342' }, // https://docs.google.com/forms/d/e/<id>/formResponse, entry.123, entry.456
   formspree: { endpoint: '' }                                // https://formspree.io/f/<id>
 };
 
