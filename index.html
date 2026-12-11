@@ -3,296 +3,197 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vasudhai · वसुधैव कुटुम्बकम् for the age of AI</title>
-  <meta name="description" content="The world is one family. So is its intelligence. Vasudhai carries vasudhaiva kutumbakam into the age of AI: intelligence is a shared inheritance, not the property of a few.">
+  <title>Vasudhai · Emerging technology regulation in finance, explained</title>
+  <meta name="description" content="Plain-language, visual explainers on how regulators approach AI, quantum, blockchain and other emerging technologies in financial services. Free to read, share and download.">
   <link rel="canonical" href="https://vasudhai.com/">
-
-  <link rel="icon" href="favicon.ico" sizes="48x48">
-  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#FFFFFF">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vasudhai">
   <meta property="og:url" content="https://vasudhai.com/">
-  <meta property="og:title" content="Vasudhai · वसुधैव कुटुम्बकम् for the age of AI">
-  <meta property="og:description" content="The world is one family. So is its intelligence.">
+  <meta property="og:title" content="Vasudhai · Emerging technology regulation in finance, explained">
+  <meta property="og:description" content="Plain-language, visual explainers on how regulators approach AI, quantum, blockchain and other emerging technologies in financial services. Free to read, share and download.">
   <meta property="og:image" content="https://vasudhai.com/og-image-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vasudhai · for the age of AI">
-  <meta name="twitter:description" content="The world is one family. So is its intelligence.">
+  <meta name="twitter:title" content="Vasudhai · Emerging technology regulation in finance, explained">
+  <meta name="twitter:description" content="Plain-language, visual explainers on how regulators approach AI, quantum, blockchain and other emerging technologies in financial services. Free to read, share and download.">
   <meta name="twitter:image" content="https://vasudhai.com/og-image-1200x630.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --blue: #3D6BFF;
-      --ink: #0A0A0B;
-      --ink-2: #141416;
-      --white: #FFFFFF;
-      --text-2: #5C5C62;
-      --paper: #F5F5F2;
-      --graphite: #8A8A90;
-      --line: rgba(10,10,11,.08);
-      --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      --deva: "Noto Sans Devanagari", "Geist", sans-serif;
-      --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      --pad: clamp(20px, 5vw, 56px);
-      --max: 1180px;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0; background: var(--white); color: var(--ink);
-      font-family: var(--sans); font-size: 17px; line-height: 1.6;
-      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
-    }
-    a { color: var(--blue); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    img { display: block; max-width: 100%; height: auto; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
-    .label {
-      font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
-      text-transform: uppercase; color: var(--graphite);
-    }
-    .deva { font-family: var(--deva); font-weight: 600; }
-
-    /* Header */
-    header {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(255,255,255,.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-    .nav .brand img { height: 30px; width: auto; }
-    .nav ul { display: flex; gap: clamp(16px, 3vw, 36px); list-style: none; margin: 0; padding: 0; }
-    .nav ul a { color: var(--ink); font-size: 15px; font-weight: 500; opacity: .82; }
-    .nav ul a:hover { opacity: 1; text-decoration: none; }
-
-    /* Hero */
-    .hero { padding: clamp(72px, 14vh, 160px) 0 clamp(64px, 12vh, 140px); position: relative; overflow: hidden; }
-    .hero .orbit {
-      position: absolute; right: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); top: 50%; transform: translateY(-50%);
-      width: min(28vw, 380px); pointer-events: none;
-    }
-    .hero-inner { position: relative; max-width: 760px; }
-    .hero h1 {
-      margin: 0; font-family: var(--deva); font-weight: 600;
-      font-size: clamp(44px, 8.4vw, 104px); line-height: 1.15; letter-spacing: -.01em;
-    }
-    .hero .sub {
-      margin: 10px 0 0; color: var(--blue); font-weight: 500;
-      font-size: clamp(26px, 4.2vw, 52px); line-height: 1.15; letter-spacing: -.02em;
-    }
-    .hero .gloss { margin: 36px 0 44px; font-family: var(--mono); font-size: 14px; color: var(--text-2); line-height: 1.8; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      background: var(--ink); color: var(--paper); font-weight: 600; font-size: 16px;
-      padding: 14px 24px; border-radius: 999px; transition: transform .15s ease, background .15s ease;
-    }
-    .btn:hover { text-decoration: none; transform: translateY(-1px); background: #000; }
-    .btn .arrow { transition: transform .15s ease; }
-    .btn:hover .arrow { transform: translateX(3px); }
-
-    /* Cards */
-    section { scroll-margin-top: 80px; }
-    .card {
-      background: var(--paper); border: 1px solid var(--line); border-radius: 24px;
-      padding: clamp(28px, 4.5vw, 56px);
-    }
-    .card.dark { background: var(--ink); color: var(--paper); border-color: transparent; }
-    .card.dark .label { color: var(--graphite); }
-
-    /* Manifesto */
-    .manifesto { padding-bottom: 24px; }
-    .manifesto h2 {
-      margin: 28px 0 0; font-size: clamp(32px, 5vw, 60px); line-height: 1.08;
-      font-weight: 600; letter-spacing: -.03em; max-width: 15ch;
-    }
-    .manifesto h2 span { color: var(--graphite); }
-    .manifesto .lede { margin: 32px 0 0; font-size: clamp(18px, 2vw, 22px); line-height: 1.55; max-width: 40ch; color: rgba(245,245,242,.78); }
-    .manifesto-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: end; }
-    .manifesto-grid img { width: min(100%, 360px); justify-self: end; }
-
-    /* Principles (the mark) */
-    .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 24px 0; }
-    .principle .glyph { height: 40px; margin: 40px 0 28px; display: flex; align-items: center; }
-    .principle h3 { margin: 0 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
-    .principle p { margin: 0; color: var(--text-2); font-size: 16px; }
-
-    /* Work */
-    .work { padding: 24px 0 24px; }
-    .work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-    .work h2 { margin: 28px 0 12px; font-size: clamp(28px, 3.4vw, 40px); font-weight: 600; letter-spacing: -.02em; }
-    .work p { margin: 0; color: var(--text-2); max-width: 40ch; }
-    .pill {
-      display: inline-block; margin-top: 32px; font-family: var(--mono); font-size: 12px;
-      letter-spacing: .06em; text-transform: uppercase; color: var(--ink);
-      border: 1px solid rgba(10,10,11,.14); background: var(--white); border-radius: 999px; padding: 6px 12px;
-    }
-    .pill::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); margin-right: 8px; vertical-align: 1px; }
-
-    #resources h2 { line-height: 1.15; }
-    .res-row { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: end; }
-    .res-links { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-    .res-links li { border-bottom: 1px solid var(--line); }
-    .res-links a { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; color: var(--ink); font-weight: 500; }
-    .res-links a:hover { color: var(--blue); text-decoration: none; }
-
-    /* Closing */
-    .closing { padding: clamp(80px, 14vh, 140px) 0; text-align: center; }
-    .closing img { width: 72px; margin: 0 auto 36px; }
-    .closing p { margin: 0 auto; font-size: clamp(24px, 3.4vw, 40px); font-weight: 600; letter-spacing: -.02em; line-height: 1.2; max-width: 22ch; }
-    .closing p span { color: var(--graphite); }
-
-    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; }
-    .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .foot img { height: 24px; width: auto; }
-
-    @media (max-width: 1100px) { .hero .orbit { display: none; } }
-    @media (max-width: 860px) {
-      .manifesto-grid, .work-grid, .principles, .res-row { grid-template-columns: 1fr; }
-      .manifesto-grid img { justify-self: start; width: 160px; order: -1; }
-      .hero .orbit { display: none; }
-      .principle .glyph { margin-top: 0; }
-    }
-    @media (max-width: 520px) {
-      .nav ul { gap: 14px; }
-      .nav ul a { font-size: 14px; }
-      .nav .brand img { height: 24px; }
-      .nav ul li.hide-sm { display: none; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-
-  <header>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
-      <a class="brand" href="/" aria-label="Vasudhai home">
-        <img src="assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai">
-      </a>
-      <ul>
-        <li><a href="#manifesto">Manifesto</a></li>
-        <li><a href="#frameworks">Frameworks</a></li>
-        <li class="hide-sm"><a href="#tools">Tools</a></li>
-        <li><a href="/resources/">Resources</a></li>
-      </ul>
+      <a class="brand" href="/" aria-label="Vasudhai home"><img src="/assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai"></a>
+      <ul class="links" id="nav-links"><li><a href="/ai/">AI</a></li><li><a href="/quantum/">Quantum</a></li><li><a href="/blockchain/">Blockchain</a></li><li><a href="/emerging-tech/">Emerging tech</a></li><li class="sep" aria-hidden="true"></li><li><a href="/resources/">Explainers</a></li><li><a href="/about/">About</a></li></ul>
+      <a class="cta" href="#updates">Get updates</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg><svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
     </nav>
   </header>
-
-  <main>
+  <main id="main">
     <section class="hero">
-      <img class="orbit" src="assets/mark-on-light.png" width="512" height="512" alt="" aria-hidden="true">
-      <div class="wrap">
-        <div class="hero-inner">
-          <h1 lang="sa">वसुधैव कुटुम्बकम्</h1>
-          <p class="sub">for the age of AI</p>
-          <p class="gloss">vasudhaiva kutumbakam<br>“the world is one family”</p>
-          <a class="btn" href="#manifesto">Read the manifesto <span class="arrow" aria-hidden="true">→</span></a>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Emerging technology · Financial regulation</span>
+          <h1>Emerging tech regulation in finance, <span class="grad">made clear.</span></h1>
+          <p class="lede">Vasudhai turns dense regulatory papers on AI, quantum, blockchain and other emerging technologies into short, visual explainers for people in financial services.</p>
+          <div class="ctas">
+            <a class="btn btn-dark" href="/resources/">Browse explainers <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn btn-line" href="#technologies">Explore by technology</a>
+          </div>
+          <div class="facts">
+            <div><b>3</b><span>Explainers</span></div>
+            <div><b>137</b><span>Slides of analysis</span></div>
+            <div><b>4</b><span>Technology areas</span></div>
+            <div><b>Free</b><span>To read and share</span></div>
+          </div>
+        </div>
+        <div class="stack" aria-hidden="true">
+          <img class="deck d1" src="/resources/img/data-governance-01.jpg" width="1200" height="675" alt="">
+          <img class="deck d2" src="/resources/img/model-risk-management-01.jpg" width="1200" height="675" alt="">
+          <img class="deck d3" src="/resources/img/q-safe-01.jpg" width="1200" height="675" alt="">
+          <span class="chip c1"><i style="background:var(--qu)"></i>Quantum · Q-SAFE</span>
+          <span class="chip c2"><i style="background:var(--ai)"></i>AI · Model risk</span>
         </div>
       </div>
     </section>
 
-    <section id="manifesto" class="manifesto">
+    <section class="sec tint" id="technologies" style="scroll-margin-top:72px">
       <div class="wrap">
-        <div class="card dark">
-          <div class="label">Manifesto</div>
-          <div class="manifesto-grid">
-            <div>
-              <h2>The world is one family. <span>So is its intelligence.</span></h2>
-              <p class="lede">An idea from the Maha Upanishad: the whole earth is one family. Vasudhai carries it forward. Intelligence, like the earth, is a shared inheritance, not the property of a few.</p>
-            </div>
-            <img src="assets/mark-on-dark.png" width="512" height="512" alt="The Vasudhai mark: a world in its orbit, an open A, and the North Star">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Technologies</span>
+            <h2>Four areas, one clear view.</h2>
+            <p>Each technology has its own home, with the explainers, themes and regulatory developments that matter for finance.</p>
           </div>
         </div>
-
-        <div class="principles">
-          <div class="card principle">
-            <div class="label">01 · Vasudha</div>
-            <div class="glyph" aria-hidden="true">
-              <svg width="40" height="40" viewBox="0 0 40 40"><defs><linearGradient id="gEarth" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2BD4F0"/><stop offset="1" stop-color="#3D6BFF"/></linearGradient></defs><circle cx="20" cy="20" r="17" fill="none" stroke="#C1D1FF" stroke-width="2"/><circle cx="20" cy="20" r="11" fill="url(#gEarth)"/></svg>
-            </div>
-            <h3>One shared home</h3>
-            <p>The solid world in its orbit. Whatever we build, we build for the one home we share.</p>
-          </div>
-          <div class="card principle">
-            <div class="label">02 · The open A</div>
-            <div class="glyph" aria-hidden="true">
-              <svg width="40" height="40" viewBox="0 0 40 40"><path d="M6 32 L30 8 L27 36" fill="none" stroke="#C1D1FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>A for AI, and for All</h3>
-            <p>No crossbar: nothing shut in. Intelligence should stay open to everyone it touches.</p>
-          </div>
-          <div class="card principle">
-            <div class="label">03 · North Star</div>
-            <div class="glyph" aria-hidden="true">
-              <svg width="40" height="40" viewBox="0 0 40 40"><defs><linearGradient id="gStar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FF9F3C"/></linearGradient></defs><circle cx="20" cy="20" r="11" fill="url(#gStar)"/></svg>
-            </div>
-            <h3>A fixed point to steer by</h3>
-            <p>The one direction AI must keep to, whatever changes around it: for all.</p>
-          </div>
+        <div class="tech-grid">
+        <a class="tcard t-ai" href="/ai/">
+          <span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="3.5"/><path d="M12.5 3.5v4.5M19.5 3.5v4.5M12.5 24v4.5M19.5 24v4.5M3.5 12.5H8M3.5 19.5H8M24 12.5h4.5M24 19.5h4.5"/><path d="m12.6 19.6 2.3-7.2h2.2l2.3 7.2M13.5 17h5"/></svg></span><span class="num">01</span>
+          <h3>Artificial intelligence</h3>
+          <p>Model risk, data governance and the responsible use of AI by banks and regulated entities.</p>
+          <div class="foot-row"><span class="count">2 explainers</span><span class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        </a><a class="tcard t-qu" href="/quantum/">
+          <span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="16" cy="16" rx="13" ry="5.2"/><ellipse cx="16" cy="16" rx="13" ry="5.2" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5.2" transform="rotate(120 16 16)"/><circle cx="16" cy="16" r="2.4" fill="currentColor" stroke="none"/></svg></span><span class="num">02</span>
+          <h3>Quantum technology</h3>
+          <p>Why quantum computing puts today’s cryptography at risk, and how finance can move to quantum-safe security.</p>
+          <div class="foot-row"><span class="count">1 explainer</span><span class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        </a><a class="tcard t-bc" href="/blockchain/">
+          <span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9.5 3.5 15 6.6v6.3l-5.5 3.1L4 12.9V6.6z"/><path d="M22.5 3.5 28 6.6v6.3L22.5 16 17 12.9V6.6z"/><path d="M16 16.2l5.5 3.1v6.3L16 28.7l-5.5-3.1v-6.3z"/><path d="M12.2 14.6l2 1.4M19.8 14.6l-2 1.4"/></svg></span><span class="num">03</span>
+          <h3>Blockchain and digital assets</h3>
+          <p>Tokenisation, distributed ledgers and digital currencies, and how they are being regulated.</p>
+          <div class="foot-row"><span class="soon">Coming soon</span><span class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        </a><a class="tcard t-em" href="/emerging-tech/">
+          <span class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 4.5c.9 5.6 3.4 8.1 9 9-5.6.9-8.1 3.4-9 9-.9-5.6-3.4-8.1-9-9 5.6-.9 8.1-3.4 9-9z"/><path d="M24.5 19.5c.4 2.4 1.5 3.6 4 4-2.5.4-3.6 1.6-4 4-.4-2.4-1.6-3.6-4-4 2.4-.4 3.6-1.6 4-4z"/></svg></span><span class="num">04</span>
+          <h3>Other emerging technologies</h3>
+          <p>Cloud, cyber resilience, digital public infrastructure and the next wave of technology in finance.</p>
+          <div class="foot-row"><span class="soon">Coming soon</span><span class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        </a>
         </div>
       </div>
     </section>
 
-    <section class="work">
-      <div class="wrap work-grid">
-        <div id="frameworks" class="card">
-          <div class="label">Frameworks</div>
-          <h2>Frameworks</h2>
-          <p>Ways of thinking about how AI is built, governed and shared, so that its benefits reach the whole family.</p>
-          <span class="pill">In the works</span>
-        </div>
-        <div id="tools" class="card">
-          <div class="label">Tools</div>
-          <h2>Tools</h2>
-          <p>Practical, open tools that put those ideas to work, for people and organisations everywhere.</p>
-          <span class="pill">In the works</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="resources" class="work">
+    <section class="sec">
       <div class="wrap">
-        <div class="card">
-          <div class="label">Resources</div>
-          <div class="res-row">
-            <div>
-              <h2>Explainers you can share</h2>
-              <p>Visual guides to RBI guidance on quantum readiness, data governance and model risk management for regulated entities.</p>
-            </div>
-            <ul class="res-links">
-              <li><a href="/resources/q-safe/">Q-SAFE: Quantum Secure and Adaptive Financial Ecosystem <span aria-hidden="true">→</span></a></li>
-              <li><a href="/resources/data-governance/">Data Governance for Regulated Entities <span aria-hidden="true">→</span></a></li>
-              <li><a href="/resources/model-risk-management/">Model Risk Management for Regulated Entities <span aria-hidden="true">→</span></a></li>
-            </ul>
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Latest explainers</span>
+            <h2>Read the papers in minutes, not days.</h2>
           </div>
+          <a class="more" href="/resources/">All explainers →</a>
+        </div>
+        <div class="ex-grid">
+        <a class="ex t-qu" href="/resources/q-safe/" data-tech="quantum" data-card="q-safe">
+          <img src="/resources/img/q-safe-01.jpg" width="1200" height="675" alt="" loading="lazy">
+          <div class="in">
+            <span class="ttag">Quantum</span>
+            <h3>Q-SAFE: Quantum Secure and Adaptive Financial Ecosystem</h3>
+            <p>A visual walk-through of the RBI Expert Committee’s Q-SAFE report: the quantum threat to today’s cryptography, how ready Indian finance is, and the SETU framework’s 21 recommendations.</p>
+            <div class="meta-row"><span>46 slides · PDF<span class="sv"></span></span><b>Read →</b></div>
+          </div>
+        </a><a class="ex t-ai" href="/resources/model-risk-management/" data-tech="ai" data-card="model-risk-management">
+          <img src="/resources/img/model-risk-management-01.jpg" width="1200" height="675" alt="" loading="lazy">
+          <div class="in">
+            <span class="ttag">AI</span>
+            <h3>Model Risk Management for Regulated Entities</h3>
+            <p>The RBI’s principles for model risk management: what counts as a model, who owns the outcome, and how models, including AI models, are governed from build to retirement.</p>
+            <div class="meta-row"><span>52 slides · PDF<span class="sv"></span></span><b>Read →</b></div>
+          </div>
+        </a><a class="ex t-ai" href="/resources/data-governance/" data-tech="ai" data-card="data-governance">
+          <img src="/resources/img/data-governance-01.jpg" width="1200" height="675" alt="" loading="lazy">
+          <div class="in">
+            <span class="ttag">AI</span>
+            <h3>Data Governance for Regulated Entities</h3>
+            <p>The RBI’s draft expectations for data governance: who is accountable, how data is governed across its lifecycle, and what changes for third-party arrangements.</p>
+            <div class="meta-row"><span>39 slides · PDF<span class="sv"></span></span><b>Read →</b></div>
+          </div>
+        </a>
         </div>
       </div>
     </section>
 
-    <section class="closing">
+    <section class="sec tint">
       <div class="wrap">
-        <img src="assets/mark-on-light.png" width="512" height="512" alt="" aria-hidden="true">
+        <div class="sec-head"><div><span class="eyebrow">How we work</span><h2>Built for the people who have to act on the rules.</h2></div></div>
+        <div class="approach">
+          <div><span class="n">01</span><h3>Source first</h3><p>Every explainer is built from the primary document: the circular, draft direction or committee report. We say clearly when a text is a draft or a recommendation.</p></div>
+          <div><span class="n">02</span><h3>Visual and structured</h3><p>Slide decks that follow the logic of the original, so a board member, risk officer or engineer can get the shape of it quickly.</p></div>
+          <div><span class="n">03</span><h3>Open to all</h3><p>Free to read, share, print and download. Knowledge about how technology is governed should be shared, not held by a few.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="sec" id="updates" style="scroll-margin-top:90px">
+      <div class="wrap">
+        <div class="band">
+          <div>
+            <div class="label">Get updates</div>
+            <h2>Get new explainers in your inbox</h2>
+            <p>One email when a new explainer is published. No noise, and you can unsubscribe at any time.</p>
+          </div>
+          <form class="subscribe" data-topic="All" novalidate>
+            <label for="u-email" class="label" style="position:absolute;left:-9999px">Email address</label>
+            <div class="row"><input id="u-email" name="email" type="email" autocomplete="email" placeholder="Your work email" required><button type="submit">Subscribe</button></div>
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+            <p class="msg" role="status"></p>
+            <p class="fine">We use your email only for Vasudhai updates and never share it.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="motto">
+      <div class="wrap">
+        <img src="/assets/mark-on-light.png" width="512" height="512" alt="" aria-hidden="true">
+        <div class="deva" lang="sa">वसुधैव कुटुम्बकम्</div>
         <p>The world is one family. <span>So is its intelligence.</span></p>
+        <a href="/about/">About Vasudhai →</a>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="wrap foot">
-      <img src="assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai">
-      <span class="label">© <span id="y">2026</span> Vasudhai · <span class="deva" style="text-transform:none;letter-spacing:0">वसुधैव कुटुम्बकम्</span></span>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <img src="/assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai">
+          <p class="about">Plain-language, visual explainers on emerging technology regulation in financial services. Free to read, share and download.</p>
+        </div>
+        <div><h4>Technologies</h4><ul><li><a href="/ai/">Artificial intelligence</a></li><li><a href="/quantum/">Quantum technology</a></li><li><a href="/blockchain/">Blockchain and digital assets</a></li><li><a href="/emerging-tech/">Other emerging technologies</a></li></ul></div>
+        <div><h4>Explainers</h4><ul><li><a href="/resources/">All explainers</a></li><li><a href="/resources/q-safe/">Q-SAFE</a></li><li><a href="/resources/model-risk-management/">Model Risk Management for Regulated Entities</a></li><li><a href="/resources/data-governance/">Data Governance for Regulated Entities</a></li></ul></div>
+        <div><h4>Vasudhai</h4><ul><li><a href="/about/">About</a></li><li><a href="/about/#approach">Our approach</a></li><li><a href="#updates">Get updates</a></li></ul></div>
+      </div>
+      <div class="foot-base">
+        <span>© <span id="y">2026</span> Vasudhai · <span class="deva">वसुधैव कुटुम्बकम्</span></span>
+        <span>Explainers are for general information, not legal or regulatory advice.</span>
+      </div>
     </div>
   </footer>
-
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>

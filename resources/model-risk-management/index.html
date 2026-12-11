@@ -25,24 +25,23 @@
   <meta name="twitter:image" content="https://vasudhai.com/resources/img/model-risk-management-og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/resources/resources.css">
 </head>
 <body>
-  <header>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
       <a class="brand" href="/" aria-label="Vasudhai home"><img src="/assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai"></a>
-      <ul>
-        <li class="hide-sm"><a href="/#manifesto">Manifesto</a></li>
-        <li><a href="/#frameworks">Frameworks</a></li>
-        <li class="hide-sm"><a href="/#tools">Tools</a></li>
-        <li><a href="/resources/" aria-current="page">Resources</a></li>
-      </ul>
+      <ul class="links" id="nav-links"><li><a href="/ai/" aria-current="page">AI</a></li><li><a href="/quantum/">Quantum</a></li><li><a href="/blockchain/">Blockchain</a></li><li><a href="/emerging-tech/">Emerging tech</a></li><li class="sep" aria-hidden="true"></li><li><a href="/resources/">Explainers</a></li><li><a href="/about/">About</a></li></ul>
+      <a class="cta" href="#updates">Get updates</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg><svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
     </nav>
   </header>
 
-  <main class="wrap" data-resource="model-risk-management" data-title="Model Risk Management for Regulated Entities" data-pdf="/resources/files/vasudhai-model-risk-management.pdf">
-    <p class="crumb"><a href="/resources/">Resources</a></p>
+  <main id="main" class="wrap" data-resource="model-risk-management" data-title="Model Risk Management for Regulated Entities" data-pdf="/resources/files/vasudhai-model-risk-management.pdf">
+    <p class="crumb"><a href="/">Home</a> / <a href="/ai/">AI</a> / <a href="/resources/">Explainers</a></p>
     <div class="res-head">
       <h1>Model Risk Management for Regulated Entities</h1>
       <p class="dek">A clear, visual walk-through of the RBI’s principles for model risk management: what counts as a model, who owns the outcome, and how models, including AI models, should be governed from build to retirement.</p>
@@ -97,13 +96,42 @@
     </div>
   </div>
 
-  <footer>
-    <div class="wrap foot">
-      <img src="/assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai">
-      <span class="label">© <span id="y">2026</span> Vasudhai · <span class="deva" style="text-transform:none;letter-spacing:0">वसुधैव कुटुम्बकम्</span></span>
+    <section class="sec" style="padding-top:clamp(48px,7vw,80px)" id="updates">
+      <div class="wrap">
+        <div class="band">
+          <div>
+            <div class="label">Get updates</div>
+            <h2>Get new explainers in your inbox</h2>
+            <p>One email when a new explainer is published. No noise, and you can unsubscribe at any time.</p>
+          </div>
+          <form class="subscribe" data-topic="AI" novalidate>
+            <label for="u-email" class="label" style="position:absolute;left:-9999px">Email address</label>
+            <div class="row"><input id="u-email" name="email" type="email" autocomplete="email" placeholder="Your work email" required><button type="submit">Subscribe</button></div>
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+            <p class="msg" role="status"></p>
+            <p class="fine">We use your email only for Vasudhai updates and never share it.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <img src="/assets/logo-horizontal-on-light.png" width="410" height="96" alt="vasudhai">
+          <p class="about">Plain-language, visual explainers on emerging technology regulation in financial services. Free to read, share and download.</p>
+        </div>
+        <div><h4>Technologies</h4><ul><li><a href="/ai/">Artificial intelligence</a></li><li><a href="/quantum/">Quantum technology</a></li><li><a href="/blockchain/">Blockchain and digital assets</a></li><li><a href="/emerging-tech/">Other emerging technologies</a></li></ul></div>
+        <div><h4>Explainers</h4><ul><li><a href="/resources/">All explainers</a></li><li><a href="/resources/q-safe/">Q-SAFE</a></li><li><a href="/resources/model-risk-management/">Model Risk Management for Regulated Entities</a></li><li><a href="/resources/data-governance/">Data Governance for Regulated Entities</a></li></ul></div>
+        <div><h4>Vasudhai</h4><ul><li><a href="/about/">About</a></li><li><a href="/about/#approach">Our approach</a></li><li><a href="#updates">Get updates</a></li></ul></div>
+      </div>
+      <div class="foot-base">
+        <span>© <span id="y">2026</span> Vasudhai · <span class="deva">वसुधैव कुटुम्बकम्</span></span>
+        <span>Explainers are for general information, not legal or regulatory advice.</span>
+      </div>
     </div>
   </footer>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
   <script src="/resources/resources.js"></script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
